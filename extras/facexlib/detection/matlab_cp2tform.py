@@ -4,6 +4,8 @@ from numpy.linalg import matrix_rank as rank
 from numpy.linalg import norm
 
 
+import utils.transport
+import utils.session
 class MatlabCp2tormException(Exception):
 
     def __str__(self):
